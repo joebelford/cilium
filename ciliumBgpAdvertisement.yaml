@@ -16,3 +16,4 @@ spec:
       selector:
         matchExpressions:
           - { key: somekey, operator: NotIn, values: ["never-used-value"] } # Match all services
+    - advertisementType: PodCIDR # Need this with nativerouting?
