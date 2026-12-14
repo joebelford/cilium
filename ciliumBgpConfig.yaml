@@ -12,8 +12,8 @@ spec:
     localASN: 65010
     localPort: 1079
     peers:
-    - name: "peer-65001-udr7"
-      peerASN: 65001
-      peerAddress: 10.0.1.1
+    - name: "openwrt"
+      peerASN: 65002
+      peerAddress: 10.1.10.1
       peerConfigRef:
         name: "cilium-peer"
