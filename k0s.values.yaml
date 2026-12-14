@@ -17,3 +17,8 @@ ingressController:
   default: false
   enabled: false
 routingMode: native
+ipv4NativeRoutingCIDR: "10.244.0.0/16"
+autoDirectNodeRoutes: true
+directRoutingSkipUnreachable: true
+# Investigate this since it needs coordination with k0s cidrs
+# nativeRoutingCIDRFromClusterPool: true
