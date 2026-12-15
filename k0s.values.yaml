@@ -1,3 +1,7 @@
+cgroup: # disabling autoMount and pointing directly to /sys/fs/cgroup is cleaner and avoids a known systemd cgroup root flag side effect.
+  autoMount:
+    enabled: false
+  hostRoot: /sys/fs/cgroup
 gatewayAPI:
   enableAlpn: true
   enableAppProtocol: true
