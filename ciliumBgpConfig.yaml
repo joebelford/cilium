@@ -6,7 +6,7 @@ metadata:
 spec:
   nodeSelector:
     matchLabels:
-      kubernetes.io/hostname: proliant.home.arpa
+      kubernetes.io/os: linux
   bgpInstances:
   - name: "instance-65010"
     localASN: 65010
